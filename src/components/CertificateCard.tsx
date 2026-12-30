@@ -10,20 +10,17 @@ interface CertificateCardProps {
 
 const COMPETENCY_SUMMARIES: Record<SkillLevel, string> = {
   Beginner:
-    'Demonstrated foundational self-study proficiency in relational querying, covering column projection, compound WHERE filtering, pattern matching with LIKE, deterministic sorting with ORDER BY & LIMIT, and summary aggregations using GROUP BY.',
+    'Demonstrated foundational self-study proficiency in relational querying, covering column selection, WHERE filtering, pattern matching with LIKE, sorting with ORDER BY & LIMIT, and grouping with COUNT.',
   Intermediate:
-    'Demonstrated intermediate self-study proficiency in multi-table relational querying, including INNER JOIN and LEFT JOIN anti-join patterns, conditional branching with CASE WHEN, scalar subqueries, and Common Table Expressions (WITH / CTEs).',
+    'Demonstrated intermediate self-study proficiency in relational querying, including INNER JOIN and LEFT JOIN anti-join patterns, conditional labels with CASE WHEN, scalar subqueries, and Common Table Expressions (WITH / CTEs).',
   Advanced:
-    'Demonstrated advanced analytical SQL self-study proficiency across window ranking functions (ROW_NUMBER), partitioned running totals, period-over-period comparisons (LAG), correlated EXISTS subqueries, and multi-CTE analytical reporting.',
+    'Demonstrated advanced SQL self-study proficiency across ROW_NUMBER ranking, running totals with SUM() OVER, previous-row comparisons with LAG, EXISTS subqueries, and CTE window totals.',
 };
 
 const FULL_CURRICULUM_LINE_1 =
-  'SELECT, WHERE, LIKE, ORDER BY & GROUP BY · Multi-Table JOINs, CASE WHEN & Subqueries';
+  'SELECT, WHERE, LIKE, ORDER BY & GROUP BY · INNER & LEFT JOINs, CASE WHEN & Subqueries';
 const FULL_CURRICULUM_LINE_2 =
-  'WITH CTEs, Window Functions (ROW_NUMBER & LAG) & Multi-CTE Analytical Pipelines';
-
-const INFORMAL_NOTICE =
-  'Informal Educational Completion Record — Not a Recognised Qualification or Credential';
+  'WITH CTEs, Window Functions (ROW_NUMBER, SUM OVER & LAG) & EXISTS Subqueries';
 
 export function CertificateCard({
   summary,
@@ -98,19 +95,13 @@ export function CertificateCard({
     doc.setTextColor(30, 58, 138);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(15.5);
-    doc.text(awardedTitle, centerX, 156, { align: 'center' });
-
-    // Informal disclaimer directly beneath subtitle
-    doc.setTextColor(100, 95, 90);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(10);
-    doc.text(INFORMAL_NOTICE, centerX, 178, { align: 'center' });
+    doc.text(awardedTitle, centerX, 162, { align: 'center' });
 
     // Awarded to label
     doc.setTextColor(87, 83, 78);
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(11);
-    doc.text('This certificate is awarded to', centerX, 214, { align: 'center' });
+    doc.text('This certificate is awarded to', centerX, 206, { align: 'center' });
 
     // Recipient name
     doc.setTextColor(28, 25, 23);
@@ -275,9 +266,6 @@ export function CertificateCard({
                 Certificate of Completion
               </h2>
               <p className="text-lg sm:text-xl font-semibold text-blue-900">{awardedTitle}</p>
-              <p className="text-sm font-medium text-stone-600">
-                {INFORMAL_NOTICE}
-              </p>
             </div>
 
             <div className="space-y-2 pt-2">

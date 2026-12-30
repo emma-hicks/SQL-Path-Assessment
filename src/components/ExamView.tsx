@@ -41,7 +41,7 @@ const EXAM_OPTIONS: ExamOption[] = [
     title: 'Beginner SQL Exam',
     subtitle: '5 Challenges · Pass 3/5 for Beginner Completion Record',
     description:
-      'Covers SELECT column filtering, WHERE logic (IN & AND), LIKE pattern matching, ORDER BY & LIMIT, and GROUP BY with COUNT & SUM.',
+      'Covers SELECT columns, simple WHERE filtering, LIKE pattern matching, ORDER BY & LIMIT, and GROUP BY with COUNT.',
     challengeCount: 5,
   },
   {
@@ -49,7 +49,7 @@ const EXAM_OPTIONS: ExamOption[] = [
     title: 'Intermediate SQL Exam',
     subtitle: '5 Challenges · Pass 3/5 for Intermediate Completion Record',
     description:
-      'Covers INNER JOIN & GROUP BY, LEFT JOIN with IS NULL, CASE WHEN conditional logic, scalar subqueries, and WITH Common Table Expressions.',
+      'Covers INNER JOIN, LEFT JOIN with IS NULL, CASE WHEN conditional labels, scalar subqueries, and WITH Common Table Expressions.',
     challengeCount: 5,
   },
   {
@@ -57,7 +57,7 @@ const EXAM_OPTIONS: ExamOption[] = [
     title: 'Advanced SQL Exam',
     subtitle: '5 Challenges · Pass 3/5 for Advanced Completion Record',
     description:
-      'Covers ROW_NUMBER window ranking, partitioned running totals, LAG period comparisons, correlated EXISTS, and multi-CTE analytical reports.',
+      'Covers ROW_NUMBER ranking, running totals with SUM() OVER, LAG previous-row comparisons, EXISTS subqueries, and CTE window totals.',
     challengeCount: 5,
   },
   {
