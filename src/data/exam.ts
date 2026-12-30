@@ -436,9 +436,9 @@ export function gradeExamEvaluations(
   let awardedLevel: SkillLevel | null = null;
 
   if (examTrack === 'full') {
-    beginnerPassed = beginnerScore >= 3;
-    intermediatePassed = beginnerPassed && intermediateScore >= 3;
-    advancedPassed = intermediatePassed && advancedScore >= 3;
+    beginnerPassed = beginnerScore >= 4;
+    intermediatePassed = beginnerPassed && intermediateScore >= 4;
+    advancedPassed = intermediatePassed && advancedScore >= 4;
 
     if (advancedPassed) {
       awardedLevel = 'Advanced';
@@ -448,13 +448,13 @@ export function gradeExamEvaluations(
       awardedLevel = 'Beginner';
     }
   } else if (examTrack === 'Beginner') {
-    beginnerPassed = beginnerScore >= 3;
+    beginnerPassed = beginnerScore >= 4;
     awardedLevel = beginnerPassed ? 'Beginner' : null;
   } else if (examTrack === 'Intermediate') {
-    intermediatePassed = intermediateScore >= 3;
+    intermediatePassed = intermediateScore >= 4;
     awardedLevel = intermediatePassed ? 'Intermediate' : null;
   } else if (examTrack === 'Advanced') {
-    advancedPassed = advancedScore >= 3;
+    advancedPassed = advancedScore >= 4;
     awardedLevel = advancedPassed ? 'Advanced' : null;
   }
 

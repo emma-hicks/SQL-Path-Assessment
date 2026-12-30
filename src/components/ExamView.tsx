@@ -39,7 +39,7 @@ const EXAM_OPTIONS: ExamOption[] = [
   {
     track: 'Beginner',
     title: 'Beginner SQL Exam',
-    subtitle: '5 Challenges · Pass 3/5 for Beginner Completion Record',
+    subtitle: '5 Challenges · Pass 4/5 for Beginner Completion Record',
     description:
       'Covers SELECT columns, simple WHERE filtering, LIKE pattern matching, ORDER BY & LIMIT, and GROUP BY with COUNT.',
     challengeCount: 5,
@@ -47,7 +47,7 @@ const EXAM_OPTIONS: ExamOption[] = [
   {
     track: 'Intermediate',
     title: 'Intermediate SQL Exam',
-    subtitle: '5 Challenges · Pass 3/5 for Intermediate Completion Record',
+    subtitle: '5 Challenges · Pass 4/5 for Intermediate Completion Record',
     description:
       'Covers INNER JOIN, LEFT JOIN with IS NULL, CASE WHEN conditional labels, scalar subqueries, and WITH Common Table Expressions.',
     challengeCount: 5,
@@ -55,7 +55,7 @@ const EXAM_OPTIONS: ExamOption[] = [
   {
     track: 'Advanced',
     title: 'Advanced SQL Exam',
-    subtitle: '5 Challenges · Pass 3/5 for Advanced Completion Record',
+    subtitle: '5 Challenges · Pass 4/5 for Advanced Completion Record',
     description:
       'Covers ROW_NUMBER ranking, running totals with SUM() OVER, LAG previous-row comparisons, EXISTS subqueries, and CTE window totals.',
     challengeCount: 5,
@@ -486,7 +486,7 @@ export function ExamView({
       passed: summary.beginnerPassed,
       moduleId: 1,
       moduleLabel: 'Module 1: Beginner SQL Foundations',
-      requirement: 'Requires 3/5',
+      requirement: 'Requires 4/5',
     },
     {
       band: 'Intermediate' as const,
@@ -495,7 +495,7 @@ export function ExamView({
       passed: summary.intermediatePassed,
       moduleId: 2,
       moduleLabel: 'Module 2: Intermediate SQL Queries',
-      requirement: summary.examTrack === 'full' ? 'Requires Beginner + 3/5' : 'Requires 3/5',
+      requirement: summary.examTrack === 'full' ? 'Requires Beginner + 4/5' : 'Requires 4/5',
     },
     {
       band: 'Advanced' as const,
@@ -504,7 +504,7 @@ export function ExamView({
       passed: summary.advancedPassed,
       moduleId: 3,
       moduleLabel: 'Module 3: Advanced SQL Analytics',
-      requirement: summary.examTrack === 'full' ? 'Requires Intermediate + 3/5' : 'Requires 3/5',
+      requirement: summary.examTrack === 'full' ? 'Requires Intermediate + 4/5' : 'Requires 4/5',
     },
   ];
 
@@ -546,7 +546,7 @@ export function ExamView({
             <p className="text-[15px] text-stone-600 max-w-2xl leading-relaxed">
               {summary.awardedLevel
                 ? 'Your informal educational completion record has been generated on-device below. It is not a recognised qualification or credential. You can update your name, print it, or download a PDF copy before closing this tab.'
-                : 'You did not reach the 3/5 threshold for this exam. Review the recommended Self-Study module below and retake the exam anytime.'}
+                : 'You did not reach the 4/5 threshold for this exam. Review the recommended Self-Study module below and retake the exam anytime.'}
             </p>
           </div>
 
